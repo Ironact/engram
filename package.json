@@ -1,0 +1,23 @@
+{
+  "name": "engram-monorepo",
+  "private": true,
+  "description": "Persistent memory layer for AI agents",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean"
+  },
+  "keywords": ["ai", "memory", "agents", "llm", "openclaw", "vector-search"],
+  "author": "Ironact <hello@ironact.net>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ironact/engram.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
